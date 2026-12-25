@@ -60,6 +60,6 @@ Completed as a virtual circuit simulation using Autodesk Tinkercad.
 
 ## Author
 
-Abinav Kumar
+GOKUL TS
 
-[LinkedIn](https://www.linkedin.com/in/abinav-kumar-k-6459b831a/)
+[LinkedIn](www.linkedin.com/in/gokul-thennarasu-94788a31b)
